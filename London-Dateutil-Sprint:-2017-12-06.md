@@ -1,6 +1,6 @@
 ## Overview:
 
-Thank you for participating in this `dateutil` sprint event. In addition to the issues on the issue tracker (which have been organized by labels), other general improvements - particularly to the documentation and build - would be very useful.
+Thank you for participating in this `dateutil` sprint event. In addition to the issues on the issue tracker (which have been organized by labels), other general improvements - particularly to the documentation, build and test - would be very useful.
 
 Two talks that might be useful, particularly for those who want to improve the documentation:
 
