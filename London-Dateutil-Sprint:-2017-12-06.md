@@ -11,7 +11,7 @@
 - [build](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3A%22help+wanted%22+label%3Abuild) - Related to CI build and release
 - [documentation](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3A%22help+wanted%22+label%3Adocumentation) - Documentation improvements
 - [time zones](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3A%22time+zones%22+label%3A%22help+wanted%22) - tzinfo classes ([tz documentation](https://dateutil.readthedocs.io/en/latest/tz.html))
-- [recurrence rules](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Arrule+label%3A%22help+wanted%22) - [rrule documentation](https://dateutil.readthedocs.io/en/latest/rrule.html) - based on [RFC 5545](hhttps://tools.ietf.org/html/rfc5545) (obsoletes [RFC 2445](https://tools.ietf.org/html/rfc2445)
+- [recurrence rules](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Arrule+label%3A%22help+wanted%22) - [rrule documentation](https://dateutil.readthedocs.io/en/latest/rrule.html) - based on [RFC 5545](https://tools.ietf.org/html/rfc5545) (obsoletes [RFC 2445](https://tools.ietf.org/html/rfc2445))
 - [parser](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Aparser+label%3A%22help+wanted%22) - Parses datetime strings ([parser documentation](https://dateutil.readthedocs.io/en/latest/parser.html))
 - [relativedelta](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Arelativedelta+label%3A%22help+wanted%22) - Calendar and other "relative" offsets ([relativedelta documentation](https://dateutil.readthedocs.io/en/latest/relativedelta.html))
 
