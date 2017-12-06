@@ -1,3 +1,12 @@
+## Overview:
+
+Thank you for participating in this `dateutil` sprint event. In addition to the issues on the issue tracker (which have been organized by labels), other general improvements - particularly to the documentation and build - would be very useful.
+
+Two talks that might be useful, particularly for those who want to improve the documentation:
+
+- PyGotham 2016 - Overview of dateutil library (~30m): [Video](https://www.youtube.com/watch?v=X_bCto95Imc), [Slides](https://pganssle.github.io/pygotham-2016-dateutil-talk/)
+- PyBay 2017 - Deeper dive into time zones and how they work (~40m): [Video](https://www.youtube.com/watch?v=l4UCKCo9FWY), [Slides](https://pganssle.github.io/pybay-2017-timezones-talk)
+
 ## Useful labels:
 
 - [help wanted](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) - Issues that have been vetted and where a PR (or other solution) would be welcome.
@@ -20,4 +29,5 @@
 
 - [Github](https://github.com/dateutil/dateutil)
 - [Documentation](https://dateutil.readthedocs.io/en/latest/)
+- [Project board](https://github.com/dateutil/dateutil/projects/3)
 - [Gitter](https://gitter.im/dateutil/dateutil)
