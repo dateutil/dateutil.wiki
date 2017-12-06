@@ -1,5 +1,3 @@
-# London dateutil sprint
-
 ## Useful labels:
 
 - [help wanted](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) - Issues that have been vetted and where a PR (or other solution) would be welcome.
