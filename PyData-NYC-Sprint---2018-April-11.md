@@ -23,6 +23,17 @@ Two talks that might be useful, particularly for those who want to improve the d
 - [recurrence rules](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Arrule+label%3A%22help+wanted%22) - [rrule documentation](https://dateutil.readthedocs.io/en/latest/rrule.html) - based on [RFC 5545](https://tools.ietf.org/html/rfc5545) (obsoletes [RFC 2445](https://tools.ietf.org/html/rfc2445))
 - [parser](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Aparser+label%3A%22help+wanted%22) - Parses datetime strings ([parser documentation](https://dateutil.readthedocs.io/en/latest/parser.html))
 - [relativedelta](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+label%3Arelativedelta+label%3A%22help+wanted%22) - Calendar and other "relative" offsets ([relativedelta documentation](https://dateutil.readthedocs.io/en/latest/relativedelta.html))
+## Highlighted issues
+These are some important issues that I would very much like in the next release. They are all medium or medium-high difficulty.
+
+### Uncompleted PRs
+1. [Adding no-zoneinfo build options](https://github.com/dateutil/dateutil/pull/613). This is basically already done and needs some additional testing. This is a medium-high difficulty item.
+2. [Implementation of the `skip` option in rrule](https://github.com/dateutil/dateutil/pull/522). This is very important and very nearly done.
+
+### Build and documentation improvements
+1. [tzwin module not building on readthedocs](https://github.com/dateutil/dateutil/issues/442). This module has documentation but none of it is present on the website because of this bug!
+1. [Start testing against master on the `tz` library](https://github.com/dateutil/dateutil/issues/617). In particular we should be building the "vanguard" version of the tz database.
+2. [Start testing against pypy on Windows](https://github.com/dateutil/dateutil/issues/451) - again, medium high difficulty.
 
 ## General (no issue) improvements
 We also welcome other general improvements for which there is no specific issue. The biggest "unstructured" improvements to be made are around test coverage and documentation.
@@ -43,21 +54,9 @@ In general, the documentation's organization needs to seriously improved. Some p
 
 4. Go through the `__all__` attribute in each of the modules and check it against the documentation. There are some completely undocumented classes and functions.
 
-## Highlighted issues
-These are some important issues that I would very much like in the next release. They are all medium or medium-high difficulty.
-
-### Uncompleted PRs
-1. [Adding no-zoneinfo build options](https://github.com/dateutil/dateutil/pull/613). This is basically already done and needs some additional testing. This is a medium-high difficulty item.
-2. [Implementation of the `skip` option in rrule](https://github.com/dateutil/dateutil/pull/522). This is very important and very nearly done.
-
-### Build and documentation improvements
-1. [tzwin module not building on readthedocs](https://github.com/dateutil/dateutil/issues/442). This module has documentation but none of it is present on the website because of this bug!
-1. [Start testing against master on the `tz` library](https://github.com/dateutil/dateutil/issues/617). In particular we should be building the "vanguard" version of the tz database.
-2. [Start testing against pypy on Windows](https://github.com/dateutil/dateutil/issues/451) - again, medium high difficulty.
-
 ## Useful links:
 
 - [Github](https://github.com/dateutil/dateutil)
 - [Documentation](https://dateutil.readthedocs.io/en/latest/)
-- [Project board](https://github.com/dateutil/dateutil/projects/3)
+- [Project board](https://github.com/dateutil/dateutil/projects/4)
 - [Gitter](https://gitter.im/dateutil/dateutil)
