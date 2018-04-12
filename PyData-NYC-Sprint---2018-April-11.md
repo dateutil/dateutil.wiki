@@ -7,6 +7,10 @@ Two talks that might be useful, particularly for those who want to improve the d
 - PyGotham 2016 - Overview of dateutil library (~30m): [Video](https://www.youtube.com/watch?v=X_bCto95Imc), [Slides](https://pganssle.github.io/pygotham-2016-dateutil-talk/)
 - PyBay 2017 - Deeper dive into time zones and how they work (~40m): [Video](https://www.youtube.com/watch?v=l4UCKCo9FWY), [Slides](https://pganssle.github.io/pybay-2017-timezones-talk)
 
+## Useful information
+- Event code for wifi is "msevent05ap"
+- Rooms booked: Ambassador (6202) and Belasco (6203)
+
 ## Useful labels:
 
 - [help wanted](https://github.com/dateutil/dateutil/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) - Issues that have been vetted and where a PR (or other solution) would be welcome.
