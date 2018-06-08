@@ -10,6 +10,7 @@ Two talks that might be useful, particularly for those who want to improve the d
 ## Useful information
 - Wifi is on your badge
 - "No Photos" badges available
+- Project board: https://github.com/dateutil/dateutil/projects/5
 
 ## Useful labels:
 
@@ -61,5 +62,5 @@ In general, the documentation's organization needs to seriously improved. Some p
 
 - [Github](https://github.com/dateutil/dateutil)
 - [Documentation](https://dateutil.readthedocs.io/en/latest/)
-- [Project board](https://github.com/dateutil/dateutil/projects/4)
+- [Project board](https://github.com/dateutil/dateutil/projects/5)
 - [Gitter](https://gitter.im/dateutil/dateutil)
