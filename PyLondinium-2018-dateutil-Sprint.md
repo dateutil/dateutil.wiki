@@ -11,6 +11,7 @@ Two talks that might be useful, particularly for those who want to improve the d
 - Wifi is on your badge
 - "No Photos" badges available
 - Project board: https://github.com/dateutil/dateutil/projects/5
+- [Creating a commit with multiple authors](https://help.github.com/articles/creating-a-commit-with-multiple-authors/)
 
 ## Useful labels:
 
