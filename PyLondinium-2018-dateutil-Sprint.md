@@ -54,7 +54,7 @@ In general, the documentation's organization needs to seriously improved. Some p
 
 2. View either my [PyGotham](https://www.youtube.com/watch?v=X_bCto95Imc) ([slides](https://pganssle.github.io/pygotham-2016-dateutil-talk/)) or [PyBay](https://www.youtube.com/watch?v=l4UCKCo9FWY) ([slides](https://pganssle.github.io/pybay-2017-timezones-talk)) talks and try to read the relevant sections of the documentation. If the documentation does not give you the same understanding as the talks, note how it might be improved.
 
-3. Work through one or more of the [documentation exercises](https://github.com/dateutil/dateutil/labels/docs%20exercises), using only the dateutil documentation to guide you, and see where it falls short.
+3. Work through one or more of the [documentation exercises](https://dateutil.readthedocs.io/en/latest/exercises/index.html), using only the dateutil documentation to guide you, and see where it falls short.
 
 4. Go through the `__all__` attribute in each of the modules and check it against the documentation. There are some completely undocumented classes and functions.
 
